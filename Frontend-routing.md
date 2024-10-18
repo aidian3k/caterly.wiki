@@ -1,4 +1,4 @@
 ## Routing dla aplikacji frontendowej firmy kateringowej##
 
 ### Formularz dodanie nowego posiłku pod ###
-__ https://<domena>/catering-company/new-meal __
+**https://\<domena\>/catering-company/new-meal**
